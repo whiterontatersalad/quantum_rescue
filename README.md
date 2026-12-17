@@ -1,38 +1,30 @@
-# ⚡️ QuantumRescue
+Google translated into English:
+⚡️ QuantumRescue
+Universal Android Fastboot/OTG Flasher, Root Engine & AI Agent Terminal
 
-**Universal Android Fastboot/OTG Flasher, Root Engine & AI Agent Terminal**
+A cross-platform tool for PC (Linux/Windows) and Android (OTG) for flashing, unbricking, rooting, and managing devices through an autonomous AI agent.
 
-Кроссплатформенный комбайн для ПК (Linux/Windows) и Android (OTG) для прошивки, раскирпичивания, установки Root-прав и управления устройством через автономного ИИ-агента.
+🚀 Key Features
+1. ⚡️ Fastboot Firmware Studio (PC & OTG)
+Supports any Android smartphones : Xiaomi, Redmi, POCO, Google Pixel, OnePlus, Samsung, Realme, etc.
+Auto-detection of devices : automatic reading of serial number, model code name (curtana, surya, sweet, alioth, etc.), bootloader lock status (unlocked), active slot (A/B) and Anti-Rollback counter (ARB).
+Flashing any partitions : boot, init_boot, recovery, super, vbmeta, dtbo.cust
+Bootloop protection : option to disable integrity checking --disable-verity --disable-verificationfor vbmeta.
+Test Run : Command fastboot boot <image.img>to run TWRP or a patched kernel without flashing it into memory.
+2. 🛡️ 1-Click Root (Magisk / KernelSU)
+Automatically download the official Magisk APK from GitHub.
+Preparation and firmware modification boot.imgin one click.
+Restore phones from Linux (Debian/postmarketOS) back to pure Android with ready-made root access.
+3. 🤖 Built-in AI Agent and Terminal
+Standalone execution : write the task in simple language ( "Restore a Linux phone to a rooted Android" , "Remove Xiaomi ads" , "Check the bootloader status" ).
+The agent itself generates a chain of terminal commands, executes them, parses the output and reports.
+Offline mode : the built-in heuristic rules engine works without the Internet.
+Gemini AI : optional API key connection for solving complex non-standard firmware errors.
+4. 🧹 Safe Debloater for Xiaomi and Android
+Database of advertising and tracking services: MIUI MSA, Analytics, Daemon, Quick Apps, YellowPages, Facebook Services.
+Removal pm uninstall -k --user 0without risk of bricking and with the possibility of restoration.
+📦 Build and releases
+The project is automatically built via GitHub Actions in:
 
----
-
-## 🚀 Основные возможности
-
-### 1. ⚡️ Студия прошивки Fastboot (PC & OTG)
-* **Поддержка любых Android смартфонов**: Xiaomi, Redmi, POCO, Google Pixel, OnePlus, Samsung, Realme и др.
-* **Авто-определение устройств**: автоматическое чтение серийного номера, кодового имени модели (curtana, surya, sweet, alioth и др.), статуса блокировки загрузчика (unlocked), активного слота (A/B) и счетчика Anti-Rollback (ARB).
-* **Прошивка любых разделов**: `boot`, `init_boot`, `recovery`, `super`, `vbmeta`, `dtbo`, `cust`.
-* **Защита от бутлупа**: опция отключения проверки целостности `--disable-verity --disable-verification` для `vbmeta`.
-* **Тестовый запуск**: команда `fastboot boot <image.img>` для запуска TWRP или пропатченного ядра без прошивки в память.
-
-### 2. 🛡️ 1-Клик Root (Magisk / KernelSU)
-* Автоматическая загрузка официального Magisk APK с GitHub.
-* Подготовка и прошивка модифицированного `boot.img` в один клик.
-* Восстановление телефонов с Linux (Debian/postmarketOS) обратно на чистый Android с уже готовым Root-доступом.
-
-### 3. 🤖 Встроенный AI-Агент и Терминал
-* **Автономное выполнение**: пишите задачу простым языком (*«Верни телефон с Linux на Android с рутом»*, *«Удали рекламу Xiaomi»*, *«Проверь статус загрузчика»*).
-* Агент сам формирует цепочку терминальных команд, выполняет их, парсит вывод и отчитывается.
-* **Офлайн-режим**: встроенный эвристический движок правил работает без интернета.
-* **Gemini AI**: опциональное подключение API ключа для решения сложных нестандартных ошибок прошивки.
-
-### 4. 🧹 Безопасный Debloater для Xiaomi и Android
-* База данных рекламных и следящих сервисов: MIUI MSA, Analytics, Daemon, Quick Apps, YellowPages, Facebook Services.
-* Удаление через `pm uninstall -k --user 0` без риска кирпича и с возможностью восстановления.
-
----
-
-## 📦 Сборка и релизы
-Проект автоматически собирается через GitHub Actions в:
-* **Android APK** (Universal + Split ABIs: arm64-v8a, armeabi-v7a, x86_64)
-* **Linux Desktop bundle** (x64)
+Android APK (Universal + Split ABIs: arm64-v8a, armeabi-v7a, x86_64)
+Linux Desktop bundle (x64)
